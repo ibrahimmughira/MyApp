@@ -1,0 +1,26 @@
+# تجاهل مجلدات البناء في الخلفية
+**/bin/
+**/obj/
+
+# تجاهل مجلد node_modules للواجهة الأمامية
+**/node_modules/
+
+# تجاهل ملفات بيئة التطوير الحساسة
+*.env
+.env.*
+
+# تجاهل مجلدات Visual Studio
+.vs/
+*.user
+*.suo
+
+# تجاهل توزيعات Angular
+/frontend/dist/
+
+# تجاهل ملفات الحزم المؤقتة
+*.nuget/
+packages/
+
+# تجاهل ملفات النظام
+.DS_Store
+Thumbs.db

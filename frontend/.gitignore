@@ -1,0 +1,8 @@
+# الحزم
+node_modules/
+
+# مخرجات البناء
+dist/
+
+# ملفات البيئة المحلية
+src/environments/environment.ts

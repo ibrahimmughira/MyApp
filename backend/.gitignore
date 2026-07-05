@@ -1,0 +1,7 @@
+# تجاهل bin و obj لكل مشروع داخل backend
+**/bin/
+**/obj/
+
+# أسرار المستخدم
+*.user
+appsettings.Development.json
